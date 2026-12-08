@@ -44,10 +44,10 @@ public class BaseTest extends DataExtractor{
 			Map<String, Object> prefs = new HashMap<>();
 			prefs.put("profile.password_manager_leak_detection", false); // disable breach/leak warning <-- key one
 			options.setExperimentalOption("prefs", prefs);
-			if(browserName.contains("headless")) {
-				options.addArguments("--headless");
-		        options.addArguments("--window-size=1920,1080");
-			}
+//			if(browserName.contains("headless")) {
+//				options.addArguments("--headless");
+//		        options.addArguments("--window-size=1920,1080");
+//			}
 			driver = new ChromeDriver(options);
 		} else if (browserName.equalsIgnoreCase("firefox")) {
 			FirefoxOptions options = new FirefoxOptions();
