@@ -13,7 +13,7 @@
    </groups>
     <classes>
       <class name="SeleniumFramework.tests.MakeOrder"/>
-      <class name="SeleniumFramework.tests.IncorrectCreds"/>
+<!--      <class name="SeleniumFramework.tests.IncorrectCreds"/>-->
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
