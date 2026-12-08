@@ -1,0 +1,12 @@
+[
+	{
+		"email": "omkar@example.com",
+		"password":"P@ssw0rd",
+		"productName" : "ZARA COAT 3"
+	},
+	{
+		"email": "omkar1@example.com",
+		"password":"P@ssw0rd",
+		"productName" : "ADIDAS ORIGINAL"
+	}
+]
